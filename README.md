@@ -222,7 +222,7 @@ SEARCH KEYWORDS
 </h1>
 
 <p align="center">
-  <b>Dubai-based AI Workflow Architect & Automation Engineer.<br/>
+  <b>Dubai-based AI Platform and Operations Engineer & Automation Specialist.<br/>
   Production-grade, multi-agent systems across real estate, ops, and enterprise workflows.</b>
 </p>
 
