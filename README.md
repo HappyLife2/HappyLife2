@@ -55,10 +55,10 @@ flowchart LR
 
 I built a **Next.js and Prisma** application where teams manage boards, tasks, permissions and threaded updates. The walkthrough opens a task discussion and shows how a team can review the evidence without leaving the board.
 
-<a href="https://github.com/HappyLife2/task-orchestrator"><picture>
+<picture>
   <source media="(prefers-reduced-motion: no-preference)" srcset="https://raw.githubusercontent.com/HappyLife2/HappyLife2/main/assets/orbitboard-walkthrough.webp">
   <img src="assets/orbitboard-still.webp" width="100%" alt="OrbitBoard running with a sample AI rollout board. A task opens into a discussion about checking source citations.">
-</picture></a>
+</picture>
 
 *Captured from the running public application with a fictional workspace.* [Explore OrbitBoard](https://github.com/HappyLife2/task-orchestrator) · [Read the data model](https://github.com/HappyLife2/task-orchestrator/blob/main/prisma/schema.prisma) · [Inspect the board UI](https://github.com/HappyLife2/task-orchestrator/blob/main/src/components/BoardView.tsx)
 
